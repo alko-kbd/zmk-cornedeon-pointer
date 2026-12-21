@@ -1,0 +1,74 @@
+
+# Central Side Configuration
+#
+# The side on which the PS/2 mouse is connected MUST be the central side.
+#
+# By default zmk configures the LEFT side as the central side. But most people
+# want to connect their pointing devices to the RIGHT side.
+#
+# So, you need to define that the central side is the one to which the
+# pointing device is connected to.
+
+### Options that should be enabled on both sides ###########################
+#
+config ZMK_SPLIT
+    default y
+
+config ZMK_BATTERY_REPORT_INTERVAL
+    default 60
+
+if ZMK_DISPLAY
+
+config LVGL
+    default n
+
+config I2C
+    default n
+
+config SSD1306
+    default n
+
+endif # ZMK_DISPLAY
+
+### Central half ##########################################################
+#
+if SHIELD_LEFT_CENTRAL || SHIELD_RIGHT_CENTRAL
+
+config ZMK_KEYBOARD_NAME
+    default "Cornedeon Ptr"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
+    default 1
+
+config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_PROXY
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_FETCHING
+    default y
+
+config ZMK_USB
+    default y
+
+if ZMK_DISPLAY
+
+config ZMK_HID_INDICATORS
+    default y
+
+config WIDGET_HID_INDICATORS_STATUS
+    default y
+
+config ZMK_WIDGET_OUTPUT_STATUS
+    default y
+
+config WIDGET_PERIPHERAL_STATUS
+	default y
+
+config WIDGET_LAYER_STATUS
+    default y
+
+endif # Display
+
+endif # Central

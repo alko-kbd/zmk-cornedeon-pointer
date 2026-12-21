@@ -1,0 +1,26 @@
+# Copyright (c) 2020 Pete Johanson
+# SPDX-License-Identifier: MIT
+
+config SHIELD_LEFT
+    def_bool $(shields_list_contains,cornedeon_pointer_left)
+
+config SHIELD_LEFT_CENTRAL
+    def_bool $(shields_list_contains,cornedeon_pointer_left_central)
+
+config SHIELD_RIGHT
+    def_bool $(shields_list_contains,cornedeon_pointer_right)
+
+config SHIELD_RIGHT_CENTRAL
+    def_bool $(shields_list_contains,cornedeon_pointer_right_central)
+
+config WIDGET_PERIPHERAL_STATUS
+	bool "Show peripheral connection status and charge"
+	default n
+
+config WIDGET_HID_INDICATORS_STATUS
+	bool "Show CAPS LOCK, NUM LOCK, SCROLL LOCK status"
+	default n
+
+config WIDGET_LAYER_STATUS
+	bool "Show current layer index or label"
+	default n

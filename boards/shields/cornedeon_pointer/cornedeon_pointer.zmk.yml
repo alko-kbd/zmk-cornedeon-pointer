@@ -1,0 +1,15 @@
+file_format: "1"
+id: corne_tp
+name: Corne TP
+type: shield
+url: https://github.com/alko-kbd/zmk-cornedeon-pointer
+requires: [pro_micro]
+exposes: [i2c_oled]
+features:
+  - keys
+  - display
+  - trackpoint
+siblings:
+  - cornedeon_pointer_left_central
+  - cornedeon_pointer_left
+  - cornedeon_pointer_right
