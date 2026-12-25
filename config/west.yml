@@ -23,6 +23,7 @@ manifest:
 
     # Module for dongle screen
     - name: zmk-dongle-screen
+      revision: main-4.1
       remote: alko
 
   self:
