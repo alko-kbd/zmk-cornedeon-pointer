@@ -6,6 +6,8 @@
 
 #include <dt-bindings/zmk/matrix_transform.h>
 #include <physical_layouts.dtsi>
+#include <input/processors.dtsi>
+#include <dt-bindings/zmk/input_transform.h>
 
 / {
     chosen {
@@ -90,6 +92,26 @@
     };
 
 };
+
+/ {
+    split_inputs {
+        #address-cells = <1>;
+        #size-cells = <0>;
+
+        tp_split: tp_split@0 {
+            status = "okay";
+            compatible = "zmk,input-split";
+            reg = <0>;
+        };
+    };
+
+    tp_listener: tp_listener {
+        status = "disabled";
+        compatible = "zmk,input-listener";
+        device = <&tp_split>;
+    };
+};
+
 
 // &pinctrl {
 //     i2c0_default: i2c0_default {

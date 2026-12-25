@@ -13,6 +13,12 @@ config SHIELD_RIGHT
 config SHIELD_RIGHT_CENTRAL
     def_bool $(shields_list_contains,cornedeon_pointer_right_central)
 
+config SHIELD_PROSPECTOR
+    def_bool $(shields_list_contains,cornedeon_pointer_prospector)
+
+config SHIELD_YADS
+    def_bool $(shields_list_contains,cornedeon_pointer_yads)
+
 config WIDGET_PERIPHERAL_STATUS
 	bool "Show peripheral connection status and charge"
 	default n

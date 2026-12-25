@@ -85,19 +85,20 @@
       require-prior-idle-ms = <250>;
     };
 
-    &mouse_ps2_input_listener {
-      input-processors =
-        // Adjust pointing device axes.
-        // This adjusts the values inside the zmk driver. Some
-        // trackpoints also allow you to adjust it in their firmware. Check
-        // the driver options below for more info.
-        <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
-        //<&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP)>,
+    // !!! Moves to shield overlay
+    // &mouse_ps2_input_listener {
+    //   input-processors =
+    //     // Adjust pointing device axes.
+    //     // This adjusts the values inside the zmk driver. Some
+    //     // trackpoints also allow you to adjust it in their firmware. Check
+    //     // the driver options below for more info.
+    //     <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+    //     //<&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP)>,
 
-        // Activate this layer while the mouse is moving and deactivate it
-        // after the timeout (in ms) since the last mouse movement.
-        <&zip_temp_layer MOUSE_TP 250>;
-    };
+    //     // Activate this layer while the mouse is moving and deactivate it
+    //     // after the timeout (in ms) since the last mouse movement.
+    //     <&zip_temp_layer MOUSE_TP 250>;
+    // };
 
 
    /*
@@ -171,13 +172,16 @@
     // Here we enable them, but we do it within the #ifdef HAS_MOUSE_TP code
     // block, which prevents compilation and potential build errors when we
     // undefine HAS_MOUSE_TP in corne_tp.keymap
-    &mouse_ps2  {
-      status = "okay";
-    };
+    //
+    // !!! Moved to shield overlay
+    // &mouse_ps2  {
+    //   status = "okay";
+    // };
 
-    &mouse_ps2_input_listener {
-      status = "okay";
-    };
+    // !!! Moved to shield overlay
+    // &mouse_ps2_input_listener {
+    //   status = "okay";
+    // };
 
     #ifdef MOUSE_PS2_DRIVER_UART
 

@@ -19,12 +19,12 @@
 ---
 include:
   - board: nice_nano//zmk
-    shield: corne_tp_left
-#    snippet: zmk-usb-logging
-    snipper: studio-rpc-usb-uart
+    shield: cornedeon_pointer_left
+  # - board: nice_nano//zmk
+  #   shield: cornedeon_pointer_right
   - board: nice_nano//zmk
-    shield: corne_tp_right
-#    snippet: zmk-usb-logging
+    shield: cornedeon_pointer_right_central
+    snipper: studio-rpc-usb-uart
 
   # Settings Reset firmware
   # This will build a firmware that can wipe all settings from your

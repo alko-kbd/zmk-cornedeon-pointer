@@ -9,13 +9,7 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/outputs.h>
 
-#define BASE 0
-#define SYMDIG 1
-#define NUMFUN 2
-#define CONTROL 3
-#define MOUSE_KEYS 4
-#define MOUSE_TP 5
-#define MOUSE_TP_SET 6
+#include "include/layers.h"
 
 /*
  * Defines to enable/disable features
@@ -79,7 +73,7 @@
      };
 
      SymDig_layer {
-          display-name = "Sym-Dig";
+          display-name = "Digits";
           bindings = <
 // ╭────────────────┬────────────────┬────────────────┬────────────────┬────────────────┬────────────────╮    ╭────────────────┬────────────────┬────────────────┬────────────────┬────────────────┬────────────────╮
      &kp TILDE        &trans           &kp LPAR         &kp RPAR         &kp STAR         &kp FSLH              &kp N7           &kp N8           &kp N9           &kp N0           &kp INS          &kp DEL
@@ -94,7 +88,7 @@
      };
 
      NumFun_layer {
-          display-name = "Num-Fun";
+          display-name = "F-Keys";
           bindings = <
 // ╭────────────────┬────────────────┬────────────────┬────────────────┬────────────────┬────────────────╮    ╭────────────────┬────────────────┬────────────────┬────────────────┬────────────────┬────────────────╮
      &kp KP_ASTERISK  &kp KP_SLASH     &kp KP_N0        &kp KP_N7        &kp KP_N8        &kp KP_N9             &kp F7           &kp F8           &kp F9           &kp F10          &kp PSCRN        &kp PAUSE_BREAK
@@ -135,7 +129,7 @@
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤    ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤
      &trans           &trans           &trans           &trans           &msc SCRL_DOWN   &none                 &none            &msc SCRL_DOWN   &trans           &trans           &trans           &trans
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤    ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤
-     &trans           &trans           &trans           &mkp MCLK        &mkp LCLK        &mkp RCLK             &mkp MCLK        &mkp LCLK        &mkp RCLK        &trans           &trans           &trans
+     &trans           &trans           &trans           &mkp MCLK        &mkp LCLK        &mkp RCLK              &mkp LCLK        &mkp RCLK       &mkp MCLK        &trans           &trans           &trans
 // ╰────────────────┴────────────────┴────────────────┴────────────────┴────────────────┴────────────────╯    ╰────────────────┴────────────────┴────────────────┴────────────────┴────────────────┴────────────────╯
           >;
      };
@@ -150,7 +144,7 @@
           display-name = "TP";
           bindings = <
 // ╭────────────────┬────────────────┬────────────────┬────────────────┬────────────────┬────────────────╮    ╭────────────────┬────────────────┬────────────────┬────────────────┬────────────────┬────────────────╮
-     U_TOG_TP_SET     U_TOG_TP_SET     &trans           &trans           &msc SCRL_UP     &trans                &trans           &trans           &trans           &trans           U_TOG_TP_SET       U_TOG_TP_SET
+     U_TOG_TP_SET     U_TOG_TP_SET     &trans           &trans           &msc SCRL_UP     &trans                &trans           &trans           &trans           &trans           U_TOG_TP_SET     U_TOG_TP_SET
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤    ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤
      &trans           &trans           &trans           &trans           &trans           &trans                &trans           &trans           &trans           &trans           &trans           &trans
 // ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤    ├────────────────┼────────────────┼────────────────┼────────────────┼────────────────┼────────────────┤

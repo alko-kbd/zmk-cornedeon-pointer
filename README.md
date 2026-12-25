@@ -6,21 +6,22 @@ Keyboard Maintainer: [alko](https://github.com/alko-kbd/) [alko@cornedeon.ru](ma
 
 Web Site: [cornedeon.ru](https://cornedeon.ru/Cornedeon-Pointer.html)
 
-![Cornedeon Pointer](./img/corne_tp.jpg)
+![Cornedeon Pointer](./img/cornedeon_pointer.jpg)
 
 ## Features
 
 - Handwired
 - 3D-printed case
 - Integrated TrackPoint
-- 1.3" OLED display
-- Custom status screen
-- Big battery 600 mA\*h
+- Optional 1.3" on-half OLED display with custom status screen
+- Battery 500 mA\*h
+- Optional dongle
+- Used own fork [PS/2 Mouse & TrackPoint zmk module](https://github.com/alko-kbd/zmk-ps2-mouse-trackpoint-driver)
+- Used own fork [Yet another Dongle Screen (YADS)](https://github.com/alko-kbd/zmk-dongle-screen/)
 
 ## Build
 
 1. With github actions.
 2. With local toolchain, see [ZMK docs](https://zmk.dev/docs/development/local-toolchain/setup).  
-   git clone https://github.com/alko-kbd/zmk-corne-tp.git  
-   ./build.sh left  
-   ./build.sh right  
+   git clone https://github.com/alko-kbd/zmk-cornedeon-pointer.git  
+   ./build.sh left|right|right_central|yads

@@ -31,3 +31,7 @@ kscan0: kscan {
 };
 
 };
+
+&tp_split {
+    status = "disabled";
+};

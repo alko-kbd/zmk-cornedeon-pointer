@@ -1,1 +1,31 @@
 #include "cornedeon_pointer_right.overlay"
+#include "../../../config/include/layers.h"
+
+&tp_split {
+    status = "disabled";
+};
+
+&mouse_ps2  {
+    status = "okay";
+};
+
+&tp_listener {
+    status = "okay";
+    device = <&mouse_ps2>;
+    input-processors =
+        // Adjust pointing device axes.
+        // This adjusts the values inside the zmk driver. Some
+        // trackpoints also allow you to adjust it in their firmware. Check
+        // the driver options below for more info.
+        <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+        //<&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP)>,
+
+        // Activate this layer while the mouse is moving and deactivate it
+        // after the timeout (in ms) since the last mouse movement.
+        <&zip_temp_layer MOUSE_TP 250>;
+
+    // scroll_mode {
+    //     layers = <1>;
+    //     input-processors = <&zip_xy_to_scroll_mapper>;
+    // };
+};
