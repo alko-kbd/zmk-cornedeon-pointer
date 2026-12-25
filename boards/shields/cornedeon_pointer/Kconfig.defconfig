@@ -11,6 +11,7 @@
 
 ### Options that should be enabled on both sides ###########################
 #
+if SHIELD_LEFT || SHIELD_RIGHT || SHIELD_LEFT_CENTRAL || SHIELD_RIGHT_CENTRAL || SHIELD_PROSPECTOR || SHIELD_YADS
 config ZMK_SPLIT
     default y
 
@@ -19,6 +20,7 @@ config ZMK_SPLIT_BLE
 
 config ZMK_BATTERY_REPORT_INTERVAL
     default 60
+endif 
 
 ### Central #######################################################################
 #
@@ -50,7 +52,7 @@ endif
 
 ### Dongle #########################################################################
 #
-if SHIELD_PROSPECTOR || SHIELD_YADS
+if SHIELD_YADS
 config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
     default 2
 endif
