@@ -21,12 +21,12 @@ include:
   - board: nice_nano//zmk
     shield: cornedeon_pointer_left
   - board: nice_nano//zmk
-    shield: cornedeon_pointer_right zmk-ps2-mouse-trackpoint-driver
+    shield: cornedeon_pointer_right
   - board: nice_nano//zmk
     shield: cornedeon_pointer_right_central
     snipper: studio-rpc-usb-uart
   - board: nice_nano//zmk
-    shield: cornedeon_pointer_yads zmk-dongle-screen
+    shield: cornedeon_pointer_yads
     snipper: studio-rpc-usb-uart
 
   # Settings Reset firmware
