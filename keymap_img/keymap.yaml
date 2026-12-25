@@ -1,0 +1,355 @@
+layout:
+  cols_thumbs_notation: 333333+6 6+333333
+layers:
+  Base:
+  - ESC
+  - Q
+  - W
+  - E
+  - R
+  - {t: T, h: '`'}
+  - Y
+  - U
+  - I
+  - O
+  - {t: P, h: '['}
+  - BSPC
+  - TAB
+  - A
+  - S
+  - D
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - ''''
+  - LSHFT
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - {t: M, h: ']'}
+  - ','
+  - .
+  - /
+  - RSHFT
+  - LCTRL
+  - LEFT
+  - RIGHT
+  - LALT
+  - Digits
+  - SPACE
+  - SPACE
+  - F-Keys
+  - RGUI
+  - UP
+  - DOWN
+  - RCTRL
+  Digits:
+  - '~'
+  - {t: ▽, type: trans}
+  - (
+  - )
+  - '*'
+  - /
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - INS
+  - DEL
+  - TAB
+  - ''
+  - '['
+  - ']'
+  - +
+  - '-'
+  - '4'
+  - '5'
+  - '6'
+  - .
+  - /
+  - \
+  - LSHFT
+  - ''
+  - '{'
+  - '}'
+  - <
+  - '>'
+  - '1'
+  - '2'
+  - '3'
+  - '='
+  - _
+  - RSHFT
+  - LCTRL
+  - HOME
+  - END
+  - Mouse Keys
+  - {type: held}
+  - RET
+  - RET
+  - {t: ▽, type: trans}
+  - RGUI
+  - PG UP
+  - PG DN
+  - RCTRL
+  F-Keys:
+  - KP ASTERISK
+  - KP SLASH
+  - KP 0
+  - KP 7
+  - KP 8
+  - KP 9
+  - F7
+  - F8
+  - F9
+  - F10
+  - PSCRN
+  - PAUSE BREAK
+  - KP PLUS
+  - KP MINUS
+  - KP DOT
+  - KP 4
+  - KP 5
+  - KP 6
+  - F4
+  - F5
+  - F6
+  - F11
+  - KP NUM
+  - SLCK
+  - LSHFT
+  - ''
+  - KP EQUAL
+  - KP 1
+  - KP 2
+  - KP 3
+  - F1
+  - F2
+  - F3
+  - F12
+  - APP
+  - RSHFT
+  - LCTRL
+  - HOME
+  - END
+  - LALT
+  - {t: ▽, type: trans}
+  - KP ENTER
+  - RET
+  - {type: held}
+  - CAPS
+  - PG UP
+  - PG DN
+  - RCTRL
+  Control:
+  - BT CLR
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
+  - OUT USB
+  - OUT BLE
+  - ''
+  - ''
+  - ''
+  - OUT TOG
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: TP Set, h: toggle}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  - ''
+  - ''
+  - ''
+  Mouse Keys:
+  - {t: TP Set, h: toggle}
+  - {t: TP Set, h: toggle}
+  - ''
+  - '&mmv MOVE_UP'
+  - '&msc SCRL_UP'
+  - ''
+  - ''
+  - '&msc SCRL_UP'
+  - '&mmv MOVE_UP'
+  - ''
+  - {t: TP Set, h: toggle}
+  - {t: TP Set, h: toggle}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mmv MOVE_LEFT'
+  - '&mmv MOVE_DOWN'
+  - '&mmv MOVE_RIGHT'
+  - ''
+  - ''
+  - '&mmv MOVE_LEFT'
+  - '&mmv MOVE_DOWN'
+  - '&mmv MOVE_RIGHT'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&msc SCRL_DOWN'
+  - ''
+  - ''
+  - '&msc SCRL_DOWN'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '&mkp MCLK', type: held}
+  - {t: '&mkp LCLK', type: held}
+  - '&mkp RCLK'
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - '&mkp MCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  TP:
+  - {t: TP Set, h: toggle}
+  - {t: TP Set, h: toggle}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&msc SCRL_UP'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: TP Set, h: toggle}
+  - {t: TP Set, h: toggle}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&msc SCRL_DOWN'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mkp MCLK'
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - '&mkp MCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  TP Set:
+  - {t: TP Set, h: toggle}
+  - {t: TP Set, h: toggle}
+  - ''
+  - '&mms 11'
+  - '&mms 10'
+  - '&mms 16'
+  - '&mms 16'
+  - '&mms 11'
+  - '&mms 10'
+  - ''
+  - {t: TP Set, h: toggle}
+  - {t: TP Set, h: toggle}
+  - '&mms 1'
+  - '&mms 1'
+  - ''
+  - '&mms 13'
+  - '&mms 12'
+  - '&mms 17'
+  - '&mms 17'
+  - '&mms 13'
+  - '&mms 12'
+  - ''
+  - '&mms 1'
+  - '&mms 1'
+  - '&mms'
+  - '&mms'
+  - ''
+  - '&mms 15'
+  - '&mms 14'
+  - ''
+  - ''
+  - '&mms 15'
+  - '&mms 14'
+  - ''
+  - '&mms'
+  - '&mms'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - ''
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Empty: ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '',
+    '', '', '', '', '', '', '', '', '', '']
+combos:
+- p: [0, 1, 2, 3]
+  k: BT CLR
+  l: [Digits]
+- p: [8, 9, 10, 11]
+  k: BT CLR
+  l: [F-Keys]
