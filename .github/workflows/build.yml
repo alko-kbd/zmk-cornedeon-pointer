@@ -6,6 +6,7 @@ on:
       - 'firmware/**'
       - 'case/**'
       - 'img/**'
+      - 'keymap_img/**'
       - '*.md'
       - '*.sh'
   pull_request:

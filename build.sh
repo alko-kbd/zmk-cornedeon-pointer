@@ -24,21 +24,17 @@ BUILD_SHIELD="${SHIELD}"
 #SNIPPETS=""
 #SNIPPETS="-S zmk-usb-logging"
 
-if [ "$1" = "right-central" ]; then
+if [ "$1" = "right_central" ]; then
     SNIPPETS="-S studio-rpc-usb-uart"
     SCONFIG="-DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n"
 fi
 
-if [ "$1" = "prospector" ]; then
-    BUILD_SHIELD="${SHIELD};prospector_adapter"
-    MODULES_DIR="${MODULES_DIR};${WORKSPACE_DIR}/ext/prospector-zmk-module"
-fi
-
 if [ "$1" = "yads" ]; then
+    SNIPPETS="-S studio-rpc-usb-uart"
+    SCONFIG="-DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n"
     BUILD_SHIELD="${SHIELD};dongle_screen"
     MODULES_DIR="${MODULES_DIR};${WORKSPACE_DIR}/ext/zmk-dongle-screen"
 fi
-
 
 echo "=== Build: ${BOARD} / ${SHIELD} | ${SNIPPETS} ==="
 
