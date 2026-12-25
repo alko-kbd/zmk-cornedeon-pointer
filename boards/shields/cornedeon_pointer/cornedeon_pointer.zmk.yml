@@ -1,6 +1,6 @@
 file_format: "1"
-id: corne_tp
-name: Corne TP
+id: cornedeon_ptr
+name: Cornedeon Pointer
 type: shield
 url: https://github.com/alko-kbd/zmk-cornedeon-pointer
 requires: [pro_micro]
@@ -10,6 +10,7 @@ features:
   - display
   - trackpoint
 siblings:
-  - cornedeon_pointer_left_central
   - cornedeon_pointer_left
   - cornedeon_pointer_right
+  - cornedeon_pointer_right_central
+  - cornedeon_pointer_yads
